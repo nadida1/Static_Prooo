@@ -4,4 +4,4 @@ Disallow: /js/
 Disallow: /images/
 Disallow: /admin/
 Allow: /
-Sitemap: https://nadida1.github.io/english/sitemap.xml
+Sitemap: https://nadida1.github.io/Static_Prooo/sitemap.xml

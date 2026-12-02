@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Записаться — English with Irina</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        English <span>with Irina</span>
+      </a>
+      <button class="menu-toggle" aria-label="Меню">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="lessons.html">Как проходят уроки</a></li>
+        <li><a href="results.html">Результаты</a></li>
+        <li><a href="contact.html" class="nav-cta">Записаться</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="contact-section" style="min-height:70vh; display:flex; align-items:center;">
+    <div class="contact-inner">
+      <h2>Записаться на диагностику</h2>
+      <p>Бесплатно · 25 минут · без обязательств. Я напишу вам в течение дня.</p>
+      
+      <div class="contact-form">
+        <form>
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" name="name" required placeholder="Как к вам обращаться?">
+          </div>
+          <div class="form-group">
+            <label for="contact">Telegram / WhatsApp / телефон *</label>
+            <input type="text" id="contact" name="contact" required placeholder="@username или +7 999 123-45-67">
+          </div>
+          <div class="form-group">
+            <label for="goal">Цель занятий</label>
+            <select id="goal" name="goal">
+              <option value="">Выберите...</option>
+              <option>ЕГЭ</option>
+              <option>ОГЭ</option>
+              <option>Разговорный английский</option>
+              <option>Для работы</option>
+              <option>Для путешествий</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="level">Примерный уровень</label>
+            <select id="level" name="level">
+              <option value="">Не знаю / хочу определить</option>
+              <option>Начинающий (A1–A2)</option>
+              <option>Средний (B1–B2)</option>
+              <option>Продвинутый (C1+)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Комментарий</label>
+            <textarea id="message" name="message" placeholder="Удобное время, вопросы..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Отправить заявку</button>
+        </form>
+      </div>
+
+      <p style="margin-top:2rem; font-size:0.95rem; color:rgba(255,255,255,0.75);">
+        Или напишите напрямую в Telegram: <strong style="color:var(--sand);">@english_with_irina</strong>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 English with Irina · Репетитор английского</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

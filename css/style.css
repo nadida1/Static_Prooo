@@ -1,5 +1,3 @@
-/* Простой личный сайт */
-
 * {
   margin: 0;
   padding: 0;
@@ -16,7 +14,6 @@ body {
   padding: 0 20px 60px;
 }
 
-/* Навигация */
 nav {
   display: flex;
   justify-content: space-between;
@@ -50,7 +47,7 @@ nav {
   color: #222;
 }
 
-/* Основной контент */
+
 h1 {
   font-size: 2rem;
   font-weight: 600;
@@ -75,7 +72,6 @@ p {
   margin-bottom: 32px;
 }
 
-/* Список */
 ul {
   margin: 16px 0 24px 20px;
   color: #444;
@@ -85,7 +81,6 @@ li {
   margin-bottom: 8px;
 }
 
-/* Кнопка */
 .btn {
   display: inline-block;
   margin-top: 8px;
@@ -101,7 +96,6 @@ li {
   background: #444;
 }
 
-/* Карточки (очень простые) */
 .cards {
   display: grid;
   gap: 16px;
@@ -126,7 +120,6 @@ li {
   color: #666;
 }
 
-/* Форма */
 form {
   margin-top: 24px;
 }
@@ -175,7 +168,6 @@ button:hover {
   background: #444;
 }
 
-/* Подвал */
 footer {
   margin-top: 64px;
   padding-top: 24px;
